@@ -10,14 +10,16 @@ This is an academic simulation with synthetic signals. It has no clinical valida
 
 The Bergman model starts at 90 mg/dL with a 100 mg/dL reference. The disturbance adds 300 mg/dL/min from minute 10 to 15. The input alone integrates to 1,500 mg/dL over five minutes, before the model's removal terms.
 
-| Metric | Original report | Saved signal arrays | Assignment check |
+| Metric | Report with 1.45 peak command | Saved signal arrays | Assignment check |
 | --- | ---: | ---: | --- |
 | Peak glucose | 1,553 mg/dL | 1,553 mg/dL at 15 min | Above 180 |
 | Return to 90–110 by minute 45 | No | No recorded return through minute 100 | Missed |
 | Maximum control output | 1.45 mU/min | 4.359 mU/min | Both below 5 |
 | Error at minute 100 | About +580 mg/dL from plot | +500.34 mg/dL | Finite-time value |
 
-The two runs failed the peak and recovery criteria. Neither reached the upper actuator limit. The final sample cannot establish steady-state error.
+A second write-up lists an assumed peak of 155.3 and recovery in 20 minutes. Neither value appears in the archived trajectory. The measured maximum is 1552.995 at minute 15, and the final glucose value is 600.341 at minute 100. The table keeps the first report separate from the archived signals.
+
+Both sets of results failed the peak and recovery criteria. Neither reached the upper actuator limit. The final sample cannot establish steady-state error.
 
 ## Why the two columns differ
 
